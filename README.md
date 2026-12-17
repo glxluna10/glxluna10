@@ -1,21 +1,21 @@
-<p align="center"><img src="./v3-banner.svg" alt="Saviara Aluna" width="100%"></p>
+<p align="center"><img src="./v5-banner.svg" alt="Menulis cerita, lalu membuatnya bisa dimainkan" width="100%"></p>
 
 <p align="center"><img src="./v4-h-about.svg" alt="Tentang aku" width="100%"></p>
 
-<p align="center"><img src="./v4-intro.svg" alt="Hai, aku Saviara Aluna, a.k.a. Luna. Siswi RPL, penulis, web developer" width="100%"></p>
+<p align="center"><img src="./v5-intro.svg" alt="Hai, aku Saviara Aluna, a.k.a. Luna. Siswi RPL, penulis, web developer" width="100%"></p>
 
 <p align="center">Siswi <b>Rekayasa Perangkat Lunak di SMK Swasta Mandiri</b> yang suka menulis di Wattpad.<br>Buatku paling seru saat cerita dan kode bertemu di satu layar.</p>
 
 <p align="center"><img src="./v4-h-work.svg" alt="Karya" width="100%"></p>
 
-<p align="center"><a href="https://github.com/glxluna10/paparazziau"><img src="./v3-paparazzi.svg" alt="PAPARAZZI, cerita interaktif" width="49%"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v3-gravitaka.svg" alt="GRAVITAKA: The Art of Possession" width="49%"></a></p>
+<p align="center"><a href="https://github.com/glxluna10/paparazziau"><img src="./v5-paparazzi.svg" alt="PAPARAZZI, cerita interaktif" width="49%"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v5-gravitaka.svg" alt="GRAVITAKA: The Art of Possession" width="49%"></a></p>
 
 <p align="center"><img src="./v4-h-tools.svg" alt="Yang aku pelajari" width="100%"></p>
 
-<p align="center"><img src="./v3-tools.svg" alt="HTML, CSS, JavaScript, Python, PHP, MySQL" width="100%"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,py,php,mysql" alt="HTML, CSS, JavaScript, Python, PHP, MySQL"></p>
 
 <p align="center"><img src="./v4-h-contact.svg" alt="Sapa aku" width="100%"></p>
 
-<p align="center"><a href="mailto:saga120310@gmail.com"><img src="./v3-email.svg" alt="Email" width="130"></a> <a href="https://instagram.com/glxluna10"><img src="./v3-instagram.svg" alt="Instagram" width="130"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v3-wattpad.svg" alt="Wattpad" width="130"></a> <a href="https://open.spotify.com/user/31mrzjigfdndslcqi76dqgvsddy4"><img src="./v3-spotify.svg" alt="Spotify" width="130"></a></p>
+<p align="center"><a href="mailto:saga120310@gmail.com"><img src="./v5-email.svg" alt="Email" width="130"></a> <a href="https://instagram.com/glxluna10"><img src="./v5-instagram.svg" alt="Instagram" width="130"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v5-wattpad.svg" alt="Wattpad" width="130"></a> <a href="https://open.spotify.com/user/31mrzjigfdndslcqi76dqgvsddy4"><img src="./v5-spotify.svg" alt="Spotify" width="130"></a></p>
 
 <p align="center"><i>Never take something as true just because you’ve heard, read, or seen it once.</i></p>
