@@ -1,16 +1,25 @@
-## Hi there 👋
+<img src="./banner.svg" alt="Saviara Aluna" width="100%">
 
-<!--
-**glxluna10/glxluna10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Siswi Rekayasa Perangkat Lunak di SMK Swasta Mandiri dan penulis di Wattpad. Aku suka menggabungkan keduanya: cerita yang hidup lewat kode.
 
-Here are some ideas to get you started:
+> *Never take something as true just because you've heard, read, or seen it once.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyek pilihan
+
+### [PAPARAZZI](https://github.com/glxluna10/paparazziau)
+Cerita interaktif (AU) berbentuk simulasi ponsel: pembaca membuka lockscreen, membaca chat, dan menjelajahi aplikasi untuk mengikuti alurnya. Chapter 1 sudah tersedia.
+
+`HTML` `CSS` `JavaScript`
+
+## Tulisan
+
+**GRAVITAKA: The Art of Possession**, sedang ditulis.
+Dark romance, mystery, dark ballerina. [Baca karyaku di Wattpad](https://www.wattpad.com/user/glxluna10).
+
+## Yang aku pelajari
+
+HTML · CSS · JavaScript · Python · PHP · MySQL
+
+## Kontak
+
+[Email](mailto:saga120310@gmail.com) · [Instagram](https://instagram.com/glxluna10) · [Wattpad](https://www.wattpad.com/user/glxluna10) · [Spotify](https://open.spotify.com/user/31mrzjigfdndslcqi76dqgvsddy4)
