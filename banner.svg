@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Saviara Aluna" xmlns:c2pa="http://c2pa.org/manifest"><style>@media (prefers-reduced-motion:no-preference){.r{stroke-dasharray:100;animation:d 7s ease-in-out infinite}@keyframes d{0%{stroke-dashoffset:100}45%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}.n{animation:f 1.8s ease-out both}.q{animation:f 1.8s .9s ease-out both}@keyframes f{from{opacity:0}to{opacity:1}}}</style>
-  <rect width="1200" height="320" rx="12" fill="#3d0f1c"/>
-  <path class="r" pathLength="100" d="M-20 262 C260 190 420 320 700 262 S1060 200 1220 236" fill="none" stroke="#c98d99" stroke-width="1.5" opacity=".7"/>
-  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
-    <text class="n" x="600" y="150" font-size="76" fill="#f6ede6">Saviara Aluna</text>
-    <text x="600" class="q" y="205" font-size="24" font-style="italic" fill="#d9a7b0">Menulis cerita, lalu membuatnya bisa dimainkan.</text>
-  </g>
-</svg>
