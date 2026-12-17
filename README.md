@@ -1,21 +1,19 @@
-<img src="./banner.svg" alt="Saviara Aluna" width="100%">
+<p align="center"><img src="./v3-banner.svg" alt="Saviara Aluna" width="100%"></p>
 
-Siswi Rekayasa Perangkat Lunak di SMK Swasta Mandiri dan penulis di Wattpad. Aku suka menggabungkan keduanya: cerita yang hidup lewat kode.
+<p align="center"><img src="./v3-h-about.svg" alt="Tentang aku" width="100%"></p>
 
-> *Never take something as true just because you've heard, read, or seen it once.*
+<p align="center"><img src="./v3-about.svg" alt="Siswi RPL di SMK Swasta Mandiri dan penulis di Wattpad" width="100%"></p>
 
-<img src="./head-proyek.svg" alt="Proyek pilihan" width="100%">
+<p align="center"><img src="./v3-h-work.svg" alt="Karya" width="100%"></p>
 
-<a href="https://github.com/glxluna10/paparazziau"><img src="./card-paparazzi.svg" alt="PAPARAZZI: cerita interaktif berbentuk simulasi ponsel" width="100%"></a>
+<p align="center"><a href="https://github.com/glxluna10/paparazziau"><img src="./v3-paparazzi.svg" alt="PAPARAZZI, cerita interaktif" width="49%"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v3-gravitaka.svg" alt="GRAVITAKA: The Art of Possession" width="49%"></a></p>
 
-<img src="./head-tulisan.svg" alt="Tulisan" width="100%">
+<p align="center"><img src="./v3-h-tools.svg" alt="Yang aku pelajari" width="100%"></p>
 
-<a href="https://www.wattpad.com/user/glxluna10"><img src="./card-gravitaka.svg" alt="GRAVITAKA: The Art of Possession, sedang ditulis" width="100%"></a>
+<p align="center"><img src="./v3-tools.svg" alt="HTML, CSS, JavaScript, Python, PHP, MySQL" width="100%"></p>
 
-<img src="./head-belajar.svg" alt="Yang aku pelajari" width="100%">
+<p align="center"><img src="./v3-h-contact.svg" alt="Sapa aku" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/HTML-6b1f33?style=for-the-badge&logo=html5&logoColor=f6ede6" alt="HTML"> <img src="https://img.shields.io/badge/CSS-6b1f33?style=for-the-badge&logo=css&logoColor=f6ede6" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-6b1f33?style=for-the-badge&logo=javascript&logoColor=f6ede6" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-6b1f33?style=for-the-badge&logo=python&logoColor=f6ede6" alt="Python"> <img src="https://img.shields.io/badge/PHP-6b1f33?style=for-the-badge&logo=php&logoColor=f6ede6" alt="PHP"> <img src="https://img.shields.io/badge/MySQL-6b1f33?style=for-the-badge&logo=mysql&logoColor=f6ede6" alt="MySQL"></p>
+<p align="center"><a href="mailto:saga120310@gmail.com"><img src="./v3-email.svg" alt="Email" width="130"></a> <a href="https://instagram.com/glxluna10"><img src="./v3-instagram.svg" alt="Instagram" width="130"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v3-wattpad.svg" alt="Wattpad" width="130"></a> <a href="https://open.spotify.com/user/31mrzjigfdndslcqi76dqgvsddy4"><img src="./v3-spotify.svg" alt="Spotify" width="130"></a></p>
 
-<img src="./head-kontak.svg" alt="Kontak" width="100%">
-
-<p align="center"><a href="mailto:saga120310@gmail.com"><img src="https://img.shields.io/badge/Email-6b1f33?style=for-the-badge&logo=gmail&logoColor=f6ede6" alt="Email"></a> <a href="https://instagram.com/glxluna10"><img src="https://img.shields.io/badge/Instagram-6b1f33?style=for-the-badge&logo=instagram&logoColor=f6ede6" alt="Instagram"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="https://img.shields.io/badge/Wattpad-6b1f33?style=for-the-badge&logo=wattpad&logoColor=f6ede6" alt="Wattpad"></a> <a href="https://open.spotify.com/user/31mrzjigfdndslcqi76dqgvsddy4"><img src="https://img.shields.io/badge/Spotify-6b1f33?style=for-the-badge&logo=spotify&logoColor=f6ede6" alt="Spotify"></a></p>
+<p align="center"><i>Never take something as true just because you’ve heard, read, or seen it once.</i></p>
