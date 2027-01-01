@@ -18,6 +18,6 @@
 
 <p align="center"><img src="./v4-h-contact.svg" alt="Sapa aku" width="100%"></p>
 
-<p align="center"><a href="mailto:saga120310@gmail.com"><img src="./v5-email.svg" alt="Email" width="130"></a> <a href="https://instagram.com/iv_042"><img src="./v6-ig-rp.svg" alt="Instagram RP" width="130"></a> <a href="https://instagram.com/lallunadream"><img src="./v6-ig-author.svg" alt="Instagram author" width="130"></a> <a href="https://www.tiktok.com/@dedeherelohya"><img src="./v6-tiktok.svg" alt="TikTok" width="130"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v5-wattpad.svg" alt="Wattpad" width="130"></a> <a href="https://open.spotify.com/user/31mrzjigfdndslcqi76dqgvsddy4?si=043f3e5750e14804"><img src="./v5-spotify.svg" alt="Spotify" width="130"></a></p>
+<p align="center"><a href="mailto:saga120310@gmail.com"><img src="./v5-email.svg" alt="Email" width="130"></a> <a href="https://instagram.com/iv_042"><img src="./v6-ig-rp.svg" alt="Instagram RP" width="130"></a> <a href="https://instagram.com/fromlalluna"><img src="./v6-ig-author.svg" alt="Instagram author" width="130"></a> <a href="https://www.tiktok.com/@dedeherelohya"><img src="./v6-tiktok.svg" alt="TikTok" width="130"></a> <a href="https://www.wattpad.com/user/glxluna10"><img src="./v5-wattpad.svg" alt="Wattpad" width="130"></a> <a href="https://open.spotify.com/user/31mrzjigfdndslcqi76dqgvsddy4?si=043f3e5750e14804"><img src="./v5-spotify.svg" alt="Spotify" width="130"></a></p>
 
 <p align="center"><i>Never take something as true just because you’ve heard, read, or seen it once.</i></p>
